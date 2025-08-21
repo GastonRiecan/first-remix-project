@@ -1,13 +1,17 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import Photos from "~/Photos/Photos";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Gaston's First Remix Project" },
+    { name: "description", content: "Bienvenido a mi primer proyecto con Remix" },
   ];
 }
 
 export default function Home() {
-  return <Welcome />;
+  return(
+    <>
+    <Photos />
+    </>
+  ) 
 }
